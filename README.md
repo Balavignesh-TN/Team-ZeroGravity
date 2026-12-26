@@ -1,7 +1,7 @@
 # Infinite Nebula
 
 **By Team ZeroGravity**  
-*NASA International Space Apps Challenge*
+*NASA  Space Apps Challenge Virudhunagar*
 
 ---
 
