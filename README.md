@@ -3,7 +3,7 @@
 **By Team ZeroGravity**  
 *NASA  Space Apps Challenge Virudhunagar*
 
-**[Play Infinite Nebula Live](https://infinite-nebula.streamlit.app/)**
+**Live Website:** [https://infinite-nebula.streamlit.app/](https://infinite-nebula.streamlit.app/)
 
 ---
 
