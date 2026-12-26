@@ -1,0 +1,102 @@
+[
+  {
+    "level": 1,
+    "zone_id": "jezero",
+    "options": [
+      "death_valley",
+      "lena_delta",
+      "mississippi_delta"
+    ],
+    "correct": "death_valley"
+  },
+  {
+    "level": 1,
+    "zone_id": "bagnold",
+    "options": [
+      "namib_desert",
+      "lena_delta",
+      "mississippi_delta"
+    ],
+    "correct": "namib_desert"
+  },
+  {
+    "level": 1,
+    "zone_id": "eberswalde",
+    "options": [
+      "mississippi_delta",
+      "namib_desert",
+      "badain_jaran"
+    ],
+    "correct": "mississippi_delta"
+  },
+  {
+    "level": 1,
+    "zone_id": "terra_sirenum",
+    "options": [
+      "atacama_desert",
+      "namib_desert",
+      "badain_jaran"
+    ],
+    "correct": "atacama_desert"
+  },
+  {
+    "level": 1,
+    "zone_id": "ares_vallis",
+    "options": [
+      "channeled_scablands",
+      "namib_desert",
+      "badain_jaran"
+    ],
+    "correct": "channeled_scablands"
+  },
+  {
+    "level": 2,
+    "zone_id": "jezero",
+    "options": [
+      "lake_eyre",
+      "altai_basin",
+      "rio_tinto"
+    ],
+    "correct": "lake_eyre"
+  },
+  {
+    "level": 2,
+    "zone_id": "bagnold",
+    "options": [
+      "white_sands",
+      "atacama_desert",
+      "qaidam_basin"
+    ],
+    "correct": "white_sands"
+  },
+  {
+    "level": 2,
+    "zone_id": "eberswalde",
+    "options": [
+      "lena_delta",
+      "white_sands",
+      "badain_jaran"
+    ],
+    "correct": "lena_delta"
+  },
+  {
+    "level": 2,
+    "zone_id": "terra_sirenum",
+    "options": [
+      "rio_tinto",
+      "channeled_scablands",
+      "axel_heiberg"
+    ],
+    "correct": "rio_tinto"
+  },
+  {
+    "level": 2,
+    "zone_id": "ares_vallis",
+    "options": [
+      "jokulsa_canyon",
+      "white_sands",
+      "badain_jaran"
+    ],
+    "correct": "jokulsa_canyon"
+  }
+]

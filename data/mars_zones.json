@@ -1,0 +1,252 @@
+[
+  {
+    "id": "jezero",
+    "name": "Jezero Crater",
+    "terrain": "ancient lake and delta",
+    "description": "Perseverance rover exploration site featuring preserved river-delta deposits and clay minerals.",
+    "image": "assets/mars/jezero.jpg",
+    "image_credit": "NASA/JPL-Caltech/MSSS",
+    "coordinates": {
+      "lat": 18.38,
+      "lon": 77.58
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -52.5,
+        "source_type": "measured",
+        "source": "NASA MEDA on Perseverance (sols 43-44 midpoint)"
+      },
+      "temp_swing_c": {
+        "value": 61.0,
+        "source_type": "measured",
+        "source": "NASA MEDA diurnal cycle (-22 \u00b0C to -83 \u00b0C)"
+      },
+      "humidity_pct": {
+        "value": 29.0,
+        "source_type": "measured",
+        "source": "NASA MEDA nighttime maximum relative humidity"
+      },
+      "slope_deg": {
+        "value": 5.5,
+        "source_type": "modeled",
+        "source": "MRO HiRISE delta foresets midpoint (2-9\u00b0)"
+      },
+      "relief_m": {
+        "value": 210.0,
+        "source_type": "modeled",
+        "source": "MRO HiRISE western delta fan preserved height"
+      },
+      "wind_ms": {
+        "value": 3.2,
+        "source_type": "measured",
+        "source": "NASA MEDA spring/summer 1.5m anemometer mean"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 3.71,
+      "pressure_pa": 600,
+      "radiation_note": "Annual surface radiation dose ~250 mSv/year (unshielded galactic cosmic rays)."
+    },
+    "demo": false
+  },
+  {
+    "id": "bagnold",
+    "name": "Bagnold Dunes",
+    "terrain": "active basaltic dune field",
+    "description": "Curiosity rover study area of active, dark basaltic sand dunes within Gale Crater.",
+    "image": "assets/mars/bagnold.jpg",
+    "image_credit": "NASA/JPL-Caltech/MSSS",
+    "coordinates": {
+      "lat": -4.59,
+      "lon": 137.44
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -42.2,
+        "source_type": "measured",
+        "source": "MSL REMS nominal mean air temp (231 K) Gale Crater"
+      },
+      "temp_swing_c": {
+        "value": 70.0,
+        "source_type": "measured",
+        "source": "MSL REMS Ground Temperature Sensor daily swing"
+      },
+      "humidity_pct": {
+        "value": 28.9,
+        "source_type": "measured",
+        "source": "MSL REMS nominal relative humidity Gale Crater"
+      },
+      "slope_deg": {
+        "value": 27.0,
+        "source_type": "measured",
+        "source": "Curiosity in-situ Namib Dune primary lee slope"
+      },
+      "relief_m": {
+        "value": 4.0,
+        "source_type": "measured",
+        "source": "Curiosity MAHLI/Mastcam Namib Dune lee slope height"
+      },
+      "wind_ms": {
+        "value": 7.0,
+        "source_type": "modeled",
+        "source": "MSL REMS typical wind speed midpoint (4-10 m/s)"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 3.71,
+      "pressure_pa": 600,
+      "radiation_note": "Low atmospheric shielding; rover traverse subject to unattenuated solar proton events."
+    },
+    "demo": false
+  },
+  {
+    "id": "eberswalde",
+    "name": "Eberswalde Crater",
+    "terrain": "fossil river delta and fan",
+    "description": "Exhumed, meandering distributary fan system providing definitive evidence of prolonged water flow.",
+    "image": "assets/mars/eberswalde.jpg",
+    "image_credit": "NASA/JPL/Malin Space Science Systems",
+    "coordinates": {
+      "lat": -24.3,
+      "lon": 326.5
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -73.6,
+        "source_type": "modeled",
+        "source": "Mars Climate Database (MCD v6.2) diurnal mean"
+      },
+      "temp_swing_c": {
+        "value": 100.0,
+        "source_type": "modeled",
+        "source": "MCD v6.2 baseline Mars surface diurnal cycle (~100 K)"
+      },
+      "humidity_pct": {
+        "value": 10.0,
+        "source_type": "modeled",
+        "source": "MCD v6.2 Mars PCM low-RH regime midpoint (<20%)"
+      },
+      "slope_deg": {
+        "value": 0.35,
+        "source_type": "modeled",
+        "source": "MGS MOLA / Malin & Edgett delta fan surface slope"
+      },
+      "relief_m": {
+        "value": 100.0,
+        "source_type": "modeled",
+        "source": "MGS MOLA exhumed delta deposit thickness (~100 m)"
+      },
+      "wind_ms": {
+        "value": 8.55,
+        "source_type": "modeled",
+        "source": "MCD v6.2 diurnal-mean horizontal wind (Ls 90 & 270)"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 3.71,
+      "pressure_pa": 600,
+      "radiation_note": "Exhumed delta sediments lack magnetic deflection; cosmic flux limits preservation of organic biosignatures."
+    },
+    "demo": false
+  },
+  {
+    "id": "terra_sirenum",
+    "name": "Terra Sirenum",
+    "terrain": "ancient chloride salt flats",
+    "description": "Southern highland chloride salt deposits formed by evaporating groundwater in the Noachian era.",
+    "image": "assets/mars/terra_sirenum.jpg",
+    "image_credit": "NASA/JPL/Arizona State University",
+    "coordinates": {
+      "lat": -39.7,
+      "lon": 210.0
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -86.2,
+        "source_type": "modeled",
+        "source": "MCD v6.2 diurnal-mean southern highland climatology"
+      },
+      "temp_swing_c": {
+        "value": 100.0,
+        "source_type": "modeled",
+        "source": "MCD v6.2 baseline diurnal cycle (~100 K)"
+      },
+      "humidity_pct": {
+        "value": 10.0,
+        "source_type": "modeled",
+        "source": "MCD v6.2 Mars PCM low-RH regime midpoint"
+      },
+      "slope_deg": {
+        "value": 1.1,
+        "source_type": "modeled",
+        "source": "MGS MOLA Gorgonum Chaos average basin floor dip"
+      },
+      "relief_m": {
+        "value": 400.0,
+        "source_type": "modeled",
+        "source": "MGS MOLA Eridania paleolake basin seafloor relief"
+      },
+      "wind_ms": {
+        "value": 1.37,
+        "source_type": "modeled",
+        "source": "MCD v6.2 diurnal-mean horizontal wind at 10m ALS"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 3.71,
+      "pressure_pa": 600,
+      "radiation_note": "Ancient crustal remnant magnetic anomalies provide localized but negligible radiation shielding."
+    },
+    "demo": false
+  },
+  {
+    "id": "ares_vallis",
+    "name": "Kasei / Ares Vallis",
+    "terrain": "catastrophic megaflood outflow channels",
+    "description": "Colossal outflow channel carved by catastrophic ancient floods, site of Mars Pathfinder landing.",
+    "image": "assets/mars/ares_vallis.jpg",
+    "image_credit": "NASA/JPL-Caltech/ESA",
+    "coordinates": {
+      "lat": 10.28,
+      "lon": 334.2
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -67.8,
+        "source_type": "modeled",
+        "source": "MCD v6.2 Pathfinder landing site annual diurnal mean"
+      },
+      "temp_swing_c": {
+        "value": 33.1,
+        "source_type": "modeled",
+        "source": "MCD v6.2 diurnal swing at 10m ALS (Pathfinder coords)"
+      },
+      "humidity_pct": {
+        "value": 5.0,
+        "source_type": "modeled",
+        "source": "MCD v6.2 water vapor VMR (Pathfinder landing site)"
+      },
+      "slope_deg": {
+        "value": 0.01,
+        "source_type": "modeled",
+        "source": "MGS MOLA channel bottom gradient (1m drop per 6km)"
+      },
+      "relief_m": {
+        "value": 1300.0,
+        "source_type": "modeled",
+        "source": "MGS MOLA outflow channel canyon incision depth"
+      },
+      "wind_ms": {
+        "value": 4.7,
+        "source_type": "modeled",
+        "source": "MCD v6.2 climatology annual average wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 3.71,
+      "pressure_pa": 600,
+      "radiation_note": "Unshielded channel plain; sediment settling velocities reduced by 0.38g gravity scale."
+    },
+    "demo": false
+  }
+]

@@ -1,0 +1,31 @@
+# Dependencies & build output
+node_modules/
+dist/
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+Thumbs.db
+.streamlit/secrets.toml
+
+# Duplicate comic images (already in public/comic/ and static/comic/)
+public/images/
+images/
+
+# Local raw downloads & unrelated personal/college files (root-anchored)
+/downloaded_csvs/
+/captions.txt
+/Assignment Question and instruction.pdf
+/Pharmacy_Inventory_System_C_Project.pdf
+/Vaccine_Status_Registration_System_Cpp_Project-2.docx
+/Report2.pdf
+/WhatsApp Image*.jpeg
+/comaprison.jpeg
+/hi.jpeg
+/Loding.jpeg
+/Pres1.jpeg
+/Pres2.jpeg
+/Pres3.jpeg
+/Scenerery.jpeg
+/Logo.jpeg
+/Report.pdf

@@ -1,0 +1,797 @@
+[
+  {
+    "id": "death_valley",
+    "name": "Death Valley",
+    "terrain": "hyperarid basin and alluvial fans",
+    "description": "Hottest and driest national park in North America with extensive saline playa and gravel fans.",
+    "country": "USA",
+    "famous": true,
+    "difficulty": 1,
+    "image": "assets/earth/death_valley.jpg",
+    "image_credit": "NPS / Public Domain",
+    "coordinates": {
+      "lat": 36.53,
+      "lon": -116.93
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 26.0,
+        "source_type": "measured",
+        "source": "NOAA 1991-2020 Furnace Creek Climate Normals"
+      },
+      "temp_swing_c": {
+        "value": 14.6,
+        "source_type": "measured",
+        "source": "NOAA Normal Daily Max minus Normal Daily Min"
+      },
+      "humidity_pct": {
+        "value": 27.0,
+        "source_type": "measured",
+        "source": "NOAA annual average relative humidity"
+      },
+      "slope_deg": {
+        "value": 2.3,
+        "source_type": "measured",
+        "source": "USGS representative alluvial fan gradient (~4%)"
+      },
+      "relief_m": {
+        "value": 3454.0,
+        "source_type": "measured",
+        "source": "NPS/USGS Telescope Peak to Badwater Basin relief"
+      },
+      "wind_ms": {
+        "value": 3.4,
+        "source_type": "measured",
+        "source": "NOAA NCDC regional station anemometers midpoint"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Shielded by full terrestrial atmosphere and Earth geomagnetic field."
+    },
+    "demo": false
+  },
+  {
+    "id": "namib_desert",
+    "name": "Namib Desert",
+    "terrain": "coastal hyperarid sand sea",
+    "description": "Ancient coastal erg featuring towering linear and star dunes with hyperarid interior zones.",
+    "country": "Namibia",
+    "famous": true,
+    "difficulty": 1,
+    "image": "assets/earth/namib.jpg",
+    "image_credit": "NASA Earth Observatory",
+    "coordinates": {
+      "lat": -24.7,
+      "lon": 15.3
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 20.6,
+        "source_type": "measured",
+        "source": "Gobabeb Research Institute monthly mean midpoint"
+      },
+      "temp_swing_c": {
+        "value": 16.5,
+        "source_type": "measured",
+        "source": "SASSCAL Gobabeb annual aperiodic daily range"
+      },
+      "humidity_pct": {
+        "value": 50.0,
+        "source_type": "measured",
+        "source": "SASSCAL / Eckardt 2013 Gobabeb average RH"
+      },
+      "slope_deg": {
+        "value": 13.5,
+        "source_type": "measured",
+        "source": "Namib Sand Sea linear dune plinth/crest midpoint"
+      },
+      "relief_m": {
+        "value": 360.0,
+        "source_type": "measured",
+        "source": "Sossusvlei star dune maximum relief"
+      },
+      "wind_ms": {
+        "value": 4.5,
+        "source_type": "measured",
+        "source": "SASSCAL Gobabeb typical wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Dense terrestrial atmosphere suppresses saltation threshold compared to Mars low pressure."
+    },
+    "demo": false
+  },
+  {
+    "id": "mississippi_delta",
+    "name": "Mississippi River Delta",
+    "terrain": "fluvial-dominated birdfoot delta",
+    "description": "Active sediment dispersal system illustrating distributary channel avulsion and lobe formation.",
+    "country": "USA",
+    "famous": true,
+    "difficulty": 1,
+    "image": "assets/earth/mississippi.jpg",
+    "image_credit": "USGS / Landsat",
+    "coordinates": {
+      "lat": 29.15,
+      "lon": -89.25
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 21.4,
+        "source_type": "measured",
+        "source": "NOAA NCEI New Orleans Airport 1991-2020 normal"
+      },
+      "temp_swing_c": {
+        "value": 8.9,
+        "source_type": "measured",
+        "source": "NOAA NCEI KMSY normal daily max minus min"
+      },
+      "humidity_pct": {
+        "value": 76.0,
+        "source_type": "measured",
+        "source": "NOAA NCEI KMSY 60-year normal relative humidity"
+      },
+      "slope_deg": {
+        "value": 0.021,
+        "source_type": "measured",
+        "source": "Modern Mississippi Delta downstream topset slope"
+      },
+      "relief_m": {
+        "value": 0.8,
+        "source_type": "measured",
+        "source": "NAVD88 coastal wetland surface elevation span"
+      },
+      "wind_ms": {
+        "value": 3.5,
+        "source_type": "measured",
+        "source": "NOAA NCEI KMSY 77-year mean wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Atmospheric pressure supports abundant liquid surface water; vegetated delta."
+    },
+    "demo": false
+  },
+  {
+    "id": "atacama_desert",
+    "name": "Atacama Desert",
+    "terrain": "hyperarid nitrate and chloride playa",
+    "description": "Oldest and driest non-polar desert on Earth, primary testing ground for Viking and Mars rovers.",
+    "country": "Chile",
+    "famous": true,
+    "difficulty": 1,
+    "image": "assets/earth/atacama.jpg",
+    "image_credit": "ESO / F. Kamphues",
+    "coordinates": {
+      "lat": -24.0,
+      "lon": -69.8
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 16.5,
+        "source_type": "measured",
+        "source": "Yungay hyperarid core meteorological stations"
+      },
+      "temp_swing_c": {
+        "value": 24.0,
+        "source_type": "measured",
+        "source": "Yungay summer diurnal temperature range"
+      },
+      "humidity_pct": {
+        "value": 36.0,
+        "source_type": "measured",
+        "source": "Yungay hyperarid core annual mean relative humidity"
+      },
+      "slope_deg": {
+        "value": 4.4,
+        "source_type": "measured",
+        "source": "Measured hillslopes at Yungay polygonal ground sites"
+      },
+      "relief_m": {
+        "value": 503.0,
+        "source_type": "measured",
+        "source": "Yungay hyperarid core transect elevation span"
+      },
+      "wind_ms": {
+        "value": 3.8,
+        "source_type": "measured",
+        "source": "Yungay station representative annual mean wind"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Intense UV solar flux at high altitude, but cosmic ray flux blocked by magnetosphere."
+    },
+    "demo": false
+  },
+  {
+    "id": "channeled_scablands",
+    "name": "Channeled Scablands",
+    "terrain": "megaflood coulees and cataracts",
+    "description": "Immense dry canyons and cataracts carved by the catastrophic Glacial Lake Missoula outburst floods.",
+    "country": "USA",
+    "famous": true,
+    "difficulty": 1,
+    "image": "assets/earth/scablands.jpg",
+    "image_credit": "USGS / Landsat 8",
+    "coordinates": {
+      "lat": 47.5,
+      "lon": -119.2
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 9.2,
+        "source_type": "measured",
+        "source": "NOAA NCEI Spokane Intl Airport 1991-2020 normal"
+      },
+      "temp_swing_c": {
+        "value": 10.4,
+        "source_type": "measured",
+        "source": "NOAA NCEI KGEG normal daily max minus min"
+      },
+      "humidity_pct": {
+        "value": 67.0,
+        "source_type": "measured",
+        "source": "NOAA NCEI KGEG annual normal relative humidity"
+      },
+      "slope_deg": {
+        "value": 0.4,
+        "source_type": "measured",
+        "source": "Regional megaflood channel gradient midpoint"
+      },
+      "relief_m": {
+        "value": 270.0,
+        "source_type": "measured",
+        "source": "Upper Grand Coulee rim-to-floor topographic relief"
+      },
+      "wind_ms": {
+        "value": 3.9,
+        "source_type": "measured",
+        "source": "NOAA NCEI KGEG 1991-2020 mean wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Earth fluid density and full gravity enabled Missoula flood discharge of 10-17 million m3/s."
+    },
+    "demo": false
+  },
+  {
+    "id": "lake_eyre",
+    "name": "Kati Thanda-Lake Eyre",
+    "terrain": "endorheic salt lake basin",
+    "description": "Massive ephemeral playa basin in Central Australia undergoing rare inundations and salt crusting.",
+    "country": "Australia",
+    "famous": false,
+    "difficulty": 2,
+    "image": "assets/earth/lake_eyre.jpg",
+    "image_credit": "NASA Earth Observatory",
+    "coordinates": {
+      "lat": -28.37,
+      "lon": 137.37
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 21.6,
+        "source_type": "measured",
+        "source": "BoM Marree Aero station (1998-2026) normal mean"
+      },
+      "temp_swing_c": {
+        "value": 15.2,
+        "source_type": "measured",
+        "source": "BoM Marree annual mean max minus mean min"
+      },
+      "humidity_pct": {
+        "value": 41.0,
+        "source_type": "measured",
+        "source": "BoM Marree diurnal relative humidity midpoint"
+      },
+      "slope_deg": {
+        "value": 0.05,
+        "source_type": "modeled",
+        "source": "Lake Eyre endorheic playa bed gradient"
+      },
+      "relief_m": {
+        "value": 25.0,
+        "source_type": "modeled",
+        "source": "Basin floor below sea level to shoreline dunes"
+      },
+      "wind_ms": {
+        "value": 4.4,
+        "source_type": "measured",
+        "source": "BoM Marree annual mean wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Endorheic salt precipitation occurs under warm terrestrial atmosphere."
+    },
+    "demo": false
+  },
+  {
+    "id": "white_sands",
+    "name": "White Sands",
+    "terrain": "gypsum sand dune field",
+    "description": "World's largest gypsum dune field situated in the Tularosa Basin of New Mexico.",
+    "country": "USA",
+    "famous": false,
+    "difficulty": 2,
+    "image": "assets/earth/white_sands.jpg",
+    "image_credit": "NPS / Public Domain",
+    "coordinates": {
+      "lat": 32.78,
+      "lon": -106.17
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 16.0,
+        "source_type": "measured",
+        "source": "GRIDMET/NOAA COOP 1991-2020 White Sands NP"
+      },
+      "temp_swing_c": {
+        "value": 19.6,
+        "source_type": "measured",
+        "source": "GRIDMET annual mean max minus mean min"
+      },
+      "humidity_pct": {
+        "value": 38.0,
+        "source_type": "modeled",
+        "source": "Chihuahuan Desert regional annual average RH"
+      },
+      "slope_deg": {
+        "value": 8.5,
+        "source_type": "modeled",
+        "source": "White Sands barchan dune stoss mode midpoint (7-10\u00b0)"
+      },
+      "relief_m": {
+        "value": 70.0,
+        "source_type": "measured",
+        "source": "White Sands National Park highest point minus lowest"
+      },
+      "wind_ms": {
+        "value": 2.2,
+        "source_type": "measured",
+        "source": "Holloman AFB 1930-1996 annual mean wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Hydrated sulfate minerals remain stable under ambient Earth humidity and atmospheric pressure."
+    },
+    "demo": false
+  },
+  {
+    "id": "lena_delta",
+    "name": "Lena Delta",
+    "terrain": "arctic permafrost delta",
+    "description": "Extensive Arctic delta into Laptev Sea with permafrost-stabilized polygonal tundra.",
+    "country": "Russia",
+    "famous": false,
+    "difficulty": 2,
+    "image": "assets/earth/lena.jpg",
+    "image_credit": "USGS / NASA",
+    "coordinates": {
+      "lat": 72.8,
+      "lon": 126.5
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -14.3,
+        "source_type": "measured",
+        "source": "Samoylov Island automatic weather station 1998-2021"
+      },
+      "temp_swing_c": {
+        "value": 7.5,
+        "source_type": "modeled",
+        "source": "Arctic coastal spring/summer diurnal temperature range"
+      },
+      "humidity_pct": {
+        "value": 85.0,
+        "source_type": "measured",
+        "source": "Tiksi weather station 1991-2020 Climate Normals"
+      },
+      "slope_deg": {
+        "value": 0.05,
+        "source_type": "modeled",
+        "source": "Permafrost distributary floodplain surface slope"
+      },
+      "relief_m": {
+        "value": 40.0,
+        "source_type": "modeled",
+        "source": "Ice-rich permafrost Yedoma island relief above sea"
+      },
+      "wind_ms": {
+        "value": 4.8,
+        "source_type": "measured",
+        "source": "Samoylov Island 1998-2021 annual mean wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Continuous ice-rich permafrost with seasonal summer active layer thawing."
+    },
+    "demo": false
+  },
+  {
+    "id": "rio_tinto",
+    "name": "Rio Tinto",
+    "terrain": "acidic iron-sulfate river system",
+    "description": "Extremely acidic river carrying abundant ferric iron and sulfate minerals, terrestrial analog for jarosite.",
+    "country": "Spain",
+    "famous": false,
+    "difficulty": 2,
+    "image": "assets/earth/rio_tinto.jpg",
+    "image_credit": "NASA / JPL",
+    "coordinates": {
+      "lat": 37.69,
+      "lon": -6.56
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 18.2,
+        "source_type": "measured",
+        "source": "AEMET Huelva station 4642E 1984-2010 normal"
+      },
+      "temp_swing_c": {
+        "value": 11.5,
+        "source_type": "measured",
+        "source": "AEMET annual mean daily max minus daily min"
+      },
+      "humidity_pct": {
+        "value": 66.0,
+        "source_type": "measured",
+        "source": "AEMET Huelva annual mean relative humidity"
+      },
+      "slope_deg": {
+        "value": 1.8,
+        "source_type": "modeled",
+        "source": "R\u00edo Tinto river channel mean descent gradient"
+      },
+      "relief_m": {
+        "value": 689.0,
+        "source_type": "modeled",
+        "source": "Pe\u00f1a de Hierro headwaters to coastal estuary relief"
+      },
+      "wind_ms": {
+        "value": 3.2,
+        "source_type": "modeled",
+        "source": "Huelva coastal basin annual representative wind"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Iron-oxidizing microbial ecosystems thrive in oxygenated Earth atmosphere."
+    },
+    "demo": false
+  },
+  {
+    "id": "jokulsa_canyon",
+    "name": "Jokulsa a Fjollum canyon",
+    "terrain": "volcanic jokulhlaup canyon",
+    "description": "Massive basaltic canyon carved by catastrophic subglacial volcanic outburst floods in northern Iceland.",
+    "country": "Iceland",
+    "famous": false,
+    "difficulty": 2,
+    "image": "assets/earth/jokulsa.jpg",
+    "image_credit": "NASA Earth Observatory",
+    "coordinates": {
+      "lat": 65.92,
+      "lon": -16.51
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 1.4,
+        "source_type": "measured",
+        "source": "Icelandic Met Office Grimsstadir 1991-2020 normal"
+      },
+      "temp_swing_c": {
+        "value": 6.5,
+        "source_type": "modeled",
+        "source": "Subarctic highland diurnal temperature amplitude"
+      },
+      "humidity_pct": {
+        "value": 78.0,
+        "source_type": "modeled",
+        "source": "Icelandic northeast highland annual average RH"
+      },
+      "slope_deg": {
+        "value": 1.2,
+        "source_type": "modeled",
+        "source": "Jokulsargljufur canyon bed regional slope"
+      },
+      "relief_m": {
+        "value": 100.0,
+        "source_type": "measured",
+        "source": "Basalt canyon gorge depth (100-120 m incision)"
+      },
+      "wind_ms": {
+        "value": 5.2,
+        "source_type": "modeled",
+        "source": "Grimsstadir highland weather station mean wind"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Subglacial volcanic floods carve columnar basalt under subarctic climate."
+    },
+    "demo": false
+  },
+  {
+    "id": "qaidam_basin",
+    "name": "Qaidam Basin",
+    "terrain": "high-altitude cold hyperarid playa",
+    "description": "Tibetan Plateau hyperarid endorheic basin filled with extensive yardang fields and evaporite playas.",
+    "country": "China",
+    "famous": false,
+    "difficulty": 3,
+    "image": "assets/earth/qaidam.jpg",
+    "image_credit": "NASA / JPL-Caltech",
+    "coordinates": {
+      "lat": 37.5,
+      "lon": 93.5
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 3.5,
+        "source_type": "measured",
+        "source": "Mangya CMA meteorological station (1980-2011)"
+      },
+      "temp_swing_c": {
+        "value": 17.5,
+        "source_type": "measured",
+        "source": "Xiao Liang Shan near Dalangtan diurnal swing (15-20\u00b0C)"
+      },
+      "humidity_pct": {
+        "value": 32.0,
+        "source_type": "modeled",
+        "source": "Mangya/Dalangtan hyperarid playa annual average RH"
+      },
+      "slope_deg": {
+        "value": 2.5,
+        "source_type": "modeled",
+        "source": "Dalangtan salt playa basin floor gradient"
+      },
+      "relief_m": {
+        "value": 60.0,
+        "source_type": "measured",
+        "source": "Internal playa floor yardang relief (60 m)"
+      },
+      "wind_ms": {
+        "value": 2.5,
+        "source_type": "measured",
+        "source": "Mangya CMA monthly mean range midpoint (1.5-3.5 m/s)"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "High elevation (2,800 m) increases solar UV flux; extreme diurnal freezing cycles."
+    },
+    "demo": false
+  },
+  {
+    "id": "badain_jaran",
+    "name": "Badain Jaran Desert",
+    "terrain": "stationary megadune system",
+    "description": "Home to the tallest stationary megadunes on Earth, held in place by underlying groundwater springs.",
+    "country": "China",
+    "famous": false,
+    "difficulty": 3,
+    "image": "assets/earth/badain_jaran.jpg",
+    "image_credit": "NASA Earth Observatory",
+    "coordinates": {
+      "lat": 39.8,
+      "lon": 102.4
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 9.2,
+        "source_type": "measured",
+        "source": "Guaizi Lake CMA meteorological station (1960-2017)"
+      },
+      "temp_swing_c": {
+        "value": 20.0,
+        "source_type": "measured",
+        "source": "Ejin Oasis desert diurnal swing (>20 \u00b0C)"
+      },
+      "humidity_pct": {
+        "value": 32.4,
+        "source_type": "measured",
+        "source": "Sumubarunjilin automated weather station"
+      },
+      "slope_deg": {
+        "value": 14.6,
+        "source_type": "measured",
+        "source": "ASTER GDEM v3 mean slope in lake group area"
+      },
+      "relief_m": {
+        "value": 453.2,
+        "source_type": "measured",
+        "source": "Electronic Total Station tallest megadune relief"
+      },
+      "wind_ms": {
+        "value": 4.96,
+        "source_type": "measured",
+        "source": "Guaizi Lake CMA station annual mean wind speed"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Inter-dune lake hydrology sustained by deep carbonate aquifer recharge."
+    },
+    "demo": false
+  },
+  {
+    "id": "axel_heiberg",
+    "name": "Axel Heiberg Island",
+    "terrain": "polar perennial cold saline springs",
+    "description": "Perennial subzero saline springs discharging through thick Arctic permafrost in the Canadian High Arctic.",
+    "country": "Canada",
+    "famous": false,
+    "difficulty": 3,
+    "image": "assets/earth/axel_heiberg.jpg",
+    "image_credit": "McGill Arctic Research Station",
+    "coordinates": {
+      "lat": 79.4,
+      "lon": -90.7
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -18.1,
+        "source_type": "measured",
+        "source": "Eureka composite 1991-2020 Canadian Climate Normals"
+      },
+      "temp_swing_c": {
+        "value": 6.6,
+        "source_type": "measured",
+        "source": "Eureka annual Daily Max (-14.8\u00b0C) minus Min (-21.4\u00b0C)"
+      },
+      "humidity_pct": {
+        "value": 70.7,
+        "source_type": "measured",
+        "source": "Eureka relative humidity normal midpoint"
+      },
+      "slope_deg": {
+        "value": 1.5,
+        "source_type": "modeled",
+        "source": "Expedition Fiord DEM modal slope midpoint (1-2\u00b0)"
+      },
+      "relief_m": {
+        "value": 1782.0,
+        "source_type": "measured",
+        "source": "Expedition Fiord sea level to White Glacier summit"
+      },
+      "wind_ms": {
+        "value": 3.0,
+        "source_type": "measured",
+        "source": "Eureka 1991-2020 annual mean wind speed (10.8 km/h)"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Subzero springs discharge liquid water through 600 m thick permafrost due to high salinity."
+    },
+    "demo": false
+  },
+  {
+    "id": "dallol",
+    "name": "Dallol",
+    "terrain": "hyperacidic hydrothermal salt dome",
+    "description": "Geothermally heated hyperacidic, hyper-saline springs in the Danakil Depression, Earth's thermal extreme.",
+    "country": "Ethiopia",
+    "famous": false,
+    "difficulty": 3,
+    "image": "assets/earth/dallol.jpg",
+    "image_credit": "ESA / Copernicus Sentinel-2",
+    "coordinates": {
+      "lat": 14.24,
+      "lon": 40.3
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": 34.6,
+        "source_type": "measured",
+        "source": "Historical meteorological station record (1960-1966)"
+      },
+      "temp_swing_c": {
+        "value": 12.0,
+        "source_type": "modeled",
+        "source": "Danakil Depression representative diurnal cycle"
+      },
+      "humidity_pct": {
+        "value": 29.0,
+        "source_type": "measured",
+        "source": "Published in-situ midday atmospheric snapshot"
+      },
+      "slope_deg": {
+        "value": 1.1,
+        "source_type": "modeled",
+        "source": "Salt dome volcanic uplift gradient across 5km"
+      },
+      "relief_m": {
+        "value": 47.5,
+        "source_type": "measured",
+        "source": "Dallol salt dome height above Assale salt plain"
+      },
+      "wind_ms": {
+        "value": 8.1,
+        "source_type": "measured",
+        "source": "In-situ anemometer measurement snapshot"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Depression at -125 m b.s.l. creates high barometric pressure and extreme ambient heat."
+    },
+    "demo": false
+  },
+  {
+    "id": "altai_basin",
+    "name": "Altai Chuya-Kuray basin",
+    "terrain": "giant current ripple gravel dunes",
+    "description": "Siberian intermontane basin featuring giant gravel ripples (up to 20m high) formed by ice-dam megafloods.",
+    "country": "Russia",
+    "famous": false,
+    "difficulty": 3,
+    "image": "assets/earth/altai.jpg",
+    "image_credit": "Russian Academy of Sciences",
+    "coordinates": {
+      "lat": 50.1,
+      "lon": 87.8
+    },
+    "params": {
+      "temp_mean_c": {
+        "value": -4.96,
+        "source_type": "measured",
+        "source": "Kosh-Agach station 1970-2015 mean (Roshydromet)"
+      },
+      "temp_swing_c": {
+        "value": 14.0,
+        "source_type": "modeled",
+        "source": "Kosh-Agach basin diurnal temperature range"
+      },
+      "humidity_pct": {
+        "value": 55.0,
+        "source_type": "modeled",
+        "source": "Altai intermontane semi-arid basin annual RH"
+      },
+      "slope_deg": {
+        "value": 1.0,
+        "source_type": "modeled",
+        "source": "Chuya-Kuray megaflood paleolake basin floor slope"
+      },
+      "relief_m": {
+        "value": 460.0,
+        "source_type": "measured",
+        "source": "Chuya basin floor to highest megaflood strandline"
+      },
+      "wind_ms": {
+        "value": 3.5,
+        "source_type": "modeled",
+        "source": "Kosh-Agach weather station annual mean wind"
+      }
+    },
+    "limits": {
+      "gravity_ms2": 9.81,
+      "pressure_pa": 101325,
+      "radiation_note": "Gravel mega-ripples carved by cataclysmic glacial outburst flood reaching ~18 million m3/s."
+    },
+    "demo": false
+  }
+]

@@ -1,0 +1,177 @@
+{
+  "weights": {
+    "temp_mean_c": 0.041,
+    "temp_swing_c": 0.032,
+    "humidity_pct": 0.268,
+    "slope_deg": 0.584,
+    "relief_m": 0.023,
+    "wind_ms": 0.052
+  },
+  "ranges": {
+    "temp_mean_c": {
+      "min": -100,
+      "max": 50
+    },
+    "temp_swing_c": {
+      "min": 0,
+      "max": 100
+    },
+    "humidity_pct": {
+      "min": 0,
+      "max": 100
+    },
+    "slope_deg": {
+      "min": 0,
+      "max": 30
+    },
+    "relief_m": {
+      "min": 0,
+      "max": 4000
+    },
+    "wind_ms": {
+      "min": 0,
+      "max": 30
+    }
+  },
+  "win_threshold": 70,
+  "level1_min_gap": 14,
+  "level2_max_gap": 10,
+  "diamonds": {
+    "total_spawns": 40,
+    "respawn_time_sec": 20,
+    "required_per_site": {
+      "1": 5,
+      "2": 10,
+      "3": 15
+    }
+  },
+  "spaceship_integrity": {
+    "base_health_pct": 0,
+    "health_per_module_pct": 20,
+    "max_health_pct": 100
+  },
+  "enable_3d": true,
+  "heightmap_path": "assets/terrain/heightmap.png",
+  "ship_parts": {
+    "jezero": {
+      "name": "Hydraulic Landing Struts",
+      "icon": "\ud83e\uddbf",
+      "description": "Heavy-duty shock absorbing suspension to withstand rough Martian regolith."
+    },
+    "bagnold": {
+      "name": "Atmospheric Ion Thruster",
+      "icon": "\ud83d\ude80",
+      "description": "High-efficiency propulsion unit tuned for thin carbon-dioxide atmospheres."
+    },
+    "eberswalde": {
+      "name": "Navigation Avionics Core",
+      "icon": "\ud83e\udded",
+      "description": "Quantum inertial guidance system capable of orbital mapping and entry descent."
+    },
+    "terra_sirenum": {
+      "name": "Cryogenic Fuel Cell",
+      "icon": "\u26a1",
+      "description": "Thermoelectric generation module insulated against diurnal freeze-thaw cycles."
+    },
+    "ares_vallis": {
+      "name": "Reinforced Heat Shield",
+      "icon": "\ud83d\udee1\ufe0f",
+      "description": "Ablative ceramic composite barrier protecting against hypersonic re-entry."
+    }
+  },
+  "param_metadata": {
+    "temp_mean_c": {
+      "label": "Mean Temperature",
+      "simple_name": "Temperature",
+      "icon": "\u2744\ufe0f",
+      "unit": "\u00b0C"
+    },
+    "temp_swing_c": {
+      "label": "Diurnal Temp Swing",
+      "simple_name": "Day & Night Swing",
+      "icon": "\ud83c\udf21\ufe0f",
+      "unit": "\u00b0C"
+    },
+    "humidity_pct": {
+      "label": "Relative Humidity",
+      "simple_name": "Moisture & Dryness",
+      "icon": "\ud83d\udca7",
+      "unit": "%"
+    },
+    "slope_deg": {
+      "label": "Average Slope",
+      "simple_name": "Hill Steepness",
+      "icon": "\ud83d\udcd0",
+      "unit": "\u00b0"
+    },
+    "relief_m": {
+      "label": "Topographic Relief",
+      "simple_name": "Mountain Height",
+      "icon": "\ud83c\udfd4\ufe0f",
+      "unit": "m"
+    },
+    "wind_ms": {
+      "label": "Average Wind Speed",
+      "simple_name": "Wind Breeze",
+      "icon": "\ud83d\udca8",
+      "unit": "m/s"
+    }
+  },
+  "dialogue": {
+    "alien_name": "Xylar the Cartographer",
+    "alien_title": "Martian Xenogeologist",
+    "greeting": "Greetings, Earth traveler! Your ship crash-landed hard across the red sands. I can salvage the spaceship modules you need, but in exchange I want to learn about your world: which Earth location is the true geological analog to this Martian zone?",
+    "simple_greeting": "Hey Space Explorer! Your rocket crash-landed! Find which place on Earth is Mars's twin, and I'll give your spaceship parts back!",
+    "prompt_select": "Study the parameters carefully and select the Earth analog that best matches this Martian zone:",
+    "simple_prompt": "Which Earth place is the twin of this Martian zone? Tap the match to fix your rocket!",
+    "correct": "Splendid scientific analysis! That Earth site is the closest analog to this Martian environment. Here is your recovered spaceship component:",
+    "simple_correct": "HOORAY! You found the Earth Twin! Here is your shiny spaceship part!",
+    "incorrect": "Not quite! That Earth site diverges in key planetary parameters. Inspect the breakdown comparison below and reconsider your hypothesis.",
+    "simple_incorrect": "Oops! Not quite the right twin! Look at the meters to compare and try again!",
+    "win_title": "Spaceship Fully Restored!",
+    "win_message": "Incredible work, astronaut! All 5 critical ship components have been recovered and reinstalled. Your spacecraft engines ignite and you are cleared for ascent into Mars orbit!"
+  },
+  "pubg_tips": [
+    "DIAMOND POWER: Collect 5💎 in Easy, 10💎 in Moderate, and 15💎 in Hard before scanning Mars analog sites.",
+    "SPACESHIP REPAIR: Every correct Earth analog restores 20% hull integrity to your damaged rocket!",
+    "EVA CONTROLS: Use W/A/S/D or on-screen touch joystick. S key walks backward naturally while scanning.",
+    "GEOLOGY SECRETS: Compare temperature swing, moisture, and terrain relief to unmask Earth's true twins!"
+  ],
+  "intro_cutscene": [
+    {
+      "slide": 1,
+      "panel": 1,
+      "image": "./comic/panel_01.png",
+      "fallback_image": "./comic/panel_01.png",
+      "caption": "A routine mission. Then, without warning, a radiation burst tears through the ship."
+    },
+    {
+      "slide": 2,
+      "panel": 2,
+      "image": "./comic/panel_02.png",
+      "fallback_image": "./comic/panel_02.png",
+      "caption": "There was no way to stop the fall."
+    },
+    {
+      "slide": 3,
+      "panel": 3,
+      "image": "./comic/panel_03.png",
+      "fallback_image": "./comic/panel_03.png",
+      "caption": "The ship was destroyed. Earth was millions of kilometers away."
+    },
+    {
+      "slide": 4,
+      "panel": 4,
+      "image": "./comic/panel_04.png",
+      "fallback_image": "./comic/panel_04.png",
+      "caption": "He was not alone on Mars."
+    },
+    {
+      "slide": 5,
+      "panel": 5,
+      "image": "./comic/panel_05.png",
+      "fallback_image": "./comic/panel_05.png",
+      "caption": "I will give you the parts you need. In return, tell me about Earth: which of your places is most like these?"
+    }
+  ]
+}

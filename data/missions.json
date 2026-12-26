@@ -1,0 +1,62 @@
+[
+  {
+    "zone_id": "jezero",
+    "brief": "I need a high-altitude arid basin with yardang ridges and evaporite clay playas to test rover wheels and sample drill caching.",
+    "expected_weights": {
+      "temp_mean_c": 0.0011,
+      "temp_swing_c": 0.0133,
+      "humidity_pct": 0.2258,
+      "slope_deg": 0.0054,
+      "relief_m": 0.0809,
+      "wind_ms": 0.6735
+    }
+  },
+  {
+    "zone_id": "bagnold",
+    "brief": "We must calibrate sand-migration sensors across giant stationary megadunes with steep slipfaces in extreme desert winds.",
+    "expected_weights": {
+      "temp_mean_c": 0.0076,
+      "temp_swing_c": 0.0259,
+      "humidity_pct": 0.8456,
+      "slope_deg": 0.0746,
+      "relief_m": 0.0241,
+      "wind_ms": 0.0222
+    }
+  },
+  {
+    "zone_id": "eberswalde",
+    "brief": "I need a polar cryogenic testing ground where subzero hypersaline brines flow through permafrost beneath exhumed fans.",
+    "expected_weights": {
+      "temp_mean_c": 0.4492,
+      "temp_swing_c": 0.0156,
+      "humidity_pct": 0.0471,
+      "slope_deg": 0.4035,
+      "relief_m": 0.0003,
+      "wind_ms": 0.0843
+    }
+  },
+  {
+    "zone_id": "terra_sirenum",
+    "brief": "Find an extreme hydrothermal salt-flat environment saturated with mineral sulfates and acidic brine pools.",
+    "expected_weights": {
+      "temp_mean_c": 0.0147,
+      "temp_swing_c": 0.0007,
+      "humidity_pct": 0.0807,
+      "slope_deg": 0.7267,
+      "relief_m": 0.1352,
+      "wind_ms": 0.042
+    }
+  },
+  {
+    "zone_id": "ares_vallis",
+    "brief": "Our lander needs a Siberian flood basin with colossal current-ripple gravel beds carved by ancient cataclysmic megafloods.",
+    "expected_weights": {
+      "temp_mean_c": 0.0343,
+      "temp_swing_c": 0.1331,
+      "humidity_pct": 0.0115,
+      "slope_deg": 0.2562,
+      "relief_m": 0.165,
+      "wind_ms": 0.3999
+    }
+  }
+]

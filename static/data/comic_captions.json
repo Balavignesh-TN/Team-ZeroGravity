@@ -1,0 +1,32 @@
+[
+  {
+    "panel": 1,
+    "image": "./comic/panel_01.png",
+    "fallback_image": "./comic/panel_01.png",
+    "caption": "A routine mission. Then, without warning, a radiation burst tears through the ship."
+  },
+  {
+    "panel": 2,
+    "image": "./comic/panel_02.png",
+    "fallback_image": "./comic/panel_02.png",
+    "caption": "There was no way to stop the fall."
+  },
+  {
+    "panel": 3,
+    "image": "./comic/panel_03.png",
+    "fallback_image": "./comic/panel_03.png",
+    "caption": "The ship was destroyed. Earth was millions of kilometers away."
+  },
+  {
+    "panel": 4,
+    "image": "./comic/panel_04.png",
+    "fallback_image": "./comic/panel_04.png",
+    "caption": "He was not alone on Mars."
+  },
+  {
+    "panel": 5,
+    "image": "./comic/panel_05.png",
+    "fallback_image": "./comic/panel_05.png",
+    "caption": "I will give you the parts you need. In return, tell me about Earth: which of your places is most like these?"
+  }
+]

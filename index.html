@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Infinite Nebula</title>
+    <link rel="stylesheet" href="/src/style.css" />
+  </head>
+  <body>
+    <!-- PUBG-Style Tactical Loading Screen Overlay -->
+    <div id="loading-screen" class="pubg-loading-screen">
+      <!-- Cosmic Space Infinite Nebula Background Layer -->
+      <div class="pubg-nebula-bg">
+        <div class="pubg-stars"></div>
+        <div class="pubg-stars-layer2"></div>
+        <div class="pubg-nebula-glow"></div>
+        <div class="pubg-tactical-grid"></div>
+        <div class="pubg-vignette"></div>
+      </div>
+
+      <!-- Instagram Transition Flash Flare Overlay -->
+      <div class="insta-warp-flare" id="insta-warp-flare"></div>
+
+      <!-- PUBG Corner Tactical Reticles -->
+      <div class="pubg-reticle reticle-tl"><span>[SECTOR: JEZERO-01]</span></div>
+      <div class="pubg-reticle reticle-tr"><span>[PING: 14ms • SOL 44]</span></div>
+      <div class="pubg-reticle reticle-bl"><span>[TEAM ZEROGRAVITY]</span></div>
+      <div class="pubg-reticle reticle-br"><span>[EVA: READY]</span></div>
+
+      <!-- Center Content Container -->
+      <div class="pubg-loading-content">
+        <!-- Top Military Banner -->
+        <div class="pubg-military-badge">
+          <span class="pubg-star">★</span>
+          <span>TEAM ZERO GRAVITY PRESENTS</span>
+          <span class="pubg-star">★</span>
+        </div>
+
+        <!-- Hero Game Title -->
+        <div class="pubg-title-wrapper">
+          <h1 class="pubg-hero-title">INFINITE NEBULA</h1>
+          <div class="pubg-sub-title">EARTH-MARS ANALOG EXPEDITION</div>
+        </div>
+
+        <!-- Matchmaking & Telemetry Status -->
+        <div class="pubg-status-block">
+          <div class="pubg-status-row">
+            <span class="pubg-status-text" id="loading-status-msg">INITIALIZING PLANETARY TELEMETRY...</span>
+            <span class="pubg-percent-text" id="loading-percent-display">0%</span>
+          </div>
+
+          <!-- Segmented Tactical Loading Bar Track -->
+          <div class="pubg-progress-track">
+            <div class="pubg-progress-fill" id="loading-bar-fill">
+              <div class="pubg-bar-chevrons"></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PUBG Field Survival Tip Card -->
+        <div class="pubg-tip-card">
+          <div class="pubg-tip-header">
+            <span class="pubg-tip-icon">💡</span>
+            <span class="pubg-tip-title">EXPEDITION FIELD MANUAL • SOL-44</span>
+          </div>
+          <p class="pubg-tip-body" id="pubg-tip-text">
+            Diamonds power your environmental scanners! Collect <strong>5💎</strong> in Easy, <strong>10💎</strong> in Moderate, and <strong>15💎</strong> in Hard before scanning Mars analog sites.
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Main Game App & Modal Container -->
+    <div id="app"></div>
+    <div id="modal-container"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
